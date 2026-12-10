@@ -1,29 +1,47 @@
-# Model Information
+**FireGuard-AI
 
-## YOLOv8n (Nano)
+*AI-powered early wildfire detection prototype for forest monitoring in Pakistan
 
-- **Source:** Ultralytics
-- **Repository:** https://github.com/ultralytics/ultralytics
-- **Model:** Pretrained YOLOv8n
-- **Training status:** Used without fine-tuning by the FireGuard AI team
-- **Input size:** 640 × 640 pixels (configurable)
+FireGuard AI explores how computer vision and automated alerting can support earlier wildfire detection in forest areas such as Margalla Hills, Galiyat and Murree.The project was developed as a collaborative pitch competition project, combining a proposed technical solution with a business and implementation strategy.
 
-## Important Notes
+Project Overview Wildfires can spread rapidly when detection and reporting are delayed. FireGuard AI proposes a camera-based monitoring system designed to identify potential fire and smoke incidents and help forest personnel respond more quickly.
 
-- This is an existing pretrained model, not a model developed or trained by the FireGuard AI team.
-- The standard YOLOv8n checkpoint is pretrained on the COCO dataset.
-- It does not natively provide dedicated fire and smoke detection classes.
-- Its inclusion in this project documentation does not establish successful wildfire detection.
-- No formal fire or smoke detection performance evaluation was conducted.
+The project focuses on four stages:
 
-## Usage Reference
+Detection: Identifying potential fire and smoke using a pre-trained YOLOv8n model.
+Verification: Applying temporal verification to reduce false alarms.
+Location Estimation: Estimating a probable fire area using camera positioning and orientation.
+Alerting: Preparing bilingual English and Urdu alert notifications.
+Proposed Features
 
-The original project code references this model through `src/detector.py`.
+Computer vision-based fire and smoke detection.
+Multi-frame temporal verification.
+Probable-area geolocation estimation.
+English and Urdu alert generation.
+Dashboard-based monitoring.
+Demo scenarios for presentation and evaluation.
+Technology Stack As described in the project documentation:
 
-The model integration and detection functionality have not been independently validated.
+Python
+YOLOv8n
+OpenCV
+Streamlit
+NumPy and Pandas
+Folium
+PyYAML
+Limitations and Scope The project materials identify several limitations:
 
-## Licensing
+Fog and dust can cause false detections.
+Sun glare and sunsets may trigger false positives.
+Night-time detection is limited.
+Geolocation estimates are approximate.
+Camera positioning and terrain assumptions affect location accuracy.
+Certain elements of the demonstration, including camera GPS positions and alert delivery, are simulated rather than connected to operational infrastructure.
 
-Refer to the official Ultralytics repository and its licensing terms before redistributing model files or derivative works:
+Project Materials
 
-https://github.com/ultralytics/ultralytics
+Project pitch presentation: FireGuard_AI_Pitch.pptx
+Project documentation: README and technical documentation (to be expanded).
+Project Status This repository initially documents the project conceptand presentation. Technical source code and implementation documentation will be added with the software contributor's participation.
+
+Note: This repository documents a demonstration-stage project, not a fully deployed wildfire monitoring system. The demonstration used sample fire and smoke media for presentation purposes. It was not a field-tested wildfire monitoring system and no formal model-performance evaluation was conducted.
