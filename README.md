@@ -49,4 +49,4 @@ Project Materials
 Project Status
 This repository initially documents the project conceptand presentation. Technical source code and implementation documentation will be added with the software contributor's participation.
 
-Note: This repository documents a demonstration-stage project, not a fully deployed wildfire monitoring system.
+Note: This repository documents a demonstration-stage project, not a fully deployed wildfire monitoring system. The demonstration used sample fire and smoke media for presentation purposes. It was not a field-tested wildfire monitoring system and no formal model-performance evaluation was conducted.
