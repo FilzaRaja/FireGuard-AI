@@ -1,0 +1,63 @@
+# FireGuard AI Configuration
+
+model:
+  path: models/yolov8n.pt
+  imgsz: 640
+
+detector:
+  conf_fire: 0.35
+  conf_smoke: 0.40
+
+video:
+  frame_stride: 3  # Process every Nth frame for CPU efficiency
+
+verifier:
+  k: 6  # Minimum detections in last N frames to verify
+  n: 10  # Lookback window size
+  iou_match: 0.3  # IoU threshold for track matching
+
+ignore_zones:
+  # Polygon coordinates in normalized image coordinates [x, y]
+  # Example: [[0.1, 0.1], [0.2, 0.1], [0.2, 0.2], [0.1, 0.2]]
+  # Per-camera zones can be added in data/cameras.json
+
+cameras_file: data/cameras.json
+
+demo:
+  scenarios:
+    - name: "Wildfire Smoke"
+      video_path: demo/smoke.mp4
+      camera_id: "margalla_1"
+    - name: "Video Clip 1"
+      video_path: demo/dv.mp4
+      camera_id: "margalla_1"
+    - name: "Video Clip 2"
+      video_path: demo/fgh.mp4
+      camera_id: "margalla_1"
+
+ui:
+  language_default: en  # en or ur
+  theme: dark
+
+paths:
+  logs: logs
+  reports: reports
+  incidents: data/incidents.json
+
+notifications:
+  # Notification settings (for real deployment)
+  email:
+    enabled: false
+    smtp_server: "smtp.gmail.com"
+    smtp_port: 587
+    sender_email: "your-email@gmail.com"
+    sender_password: "your-app-password"
+    recipients: ["fire-department@example.com"]
+  
+  webhook:
+    enabled: false
+    url: "https://your-server.com/fire-alert"
+    headers:
+      Authorization: "Bearer YOUR_TOKEN"
+  
+  # For demo purposes, notifications are simulated in the UI

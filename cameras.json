@@ -1,0 +1,23 @@
+{
+  "cameras": [
+    {
+      "id": "margalla_1",
+      "name": "Margalla Hills Viewpoint 1",
+      "lat": 33.74,
+      "lon": 73.05,
+      "heading_deg": 180,
+      "hfov_deg": 60,
+      "height_m": 50,
+      "tilt_deg": 15,
+      "image_width": 1920,
+      "image_height": 1080,
+      "simulated": true,
+      "ignore_zones": [
+        {
+          "name": "brick_kiln_area",
+          "polygon": [[0.7, 0.3], [0.85, 0.3], [0.85, 0.5], [0.7, 0.5]]
+        }
+      ]
+    }
+  ]
+}
